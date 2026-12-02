@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+data/
+dataset/
+cache/
+results/
+manifests/session_v1/
+manifests/label_efficiency/
+*.pt
+*.pth
+*.ckpt
+!checkpoints/
+!checkpoints/apgranet_p025_seed3407.pt
+*.log
+.DS_Store
