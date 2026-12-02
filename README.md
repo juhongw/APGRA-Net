@@ -32,9 +32,9 @@ See [LICENSE](LICENSE). The external proxy datasets and private FMI data retain 
 | `requirements.txt` | Python dependencies. |
 | `LICENSE` | License for the code in this repository. |
 | `.gitignore` | Excludes data, caches, checkpoints, and run outputs from Git. |
-| `docs/USER_GUIDE.md` | Data format, training, evaluation, and result interpretation. |
-| `docs/REPRODUCIBILITY.md` | Exact mapping from manuscript experiments to commands and outputs. |
-| `docs/DATA.md` | FMI confidentiality, well-disjoint split, proxy datasets, and synthetic data. |
+| `documentation/USER_GUIDE.md` | Data format, training, evaluation, and result interpretation. |
+| `documentation/REPRODUCIBILITY.md` | Exact mapping from manuscript experiments to commands and outputs. |
+| `documentation/DATA.md` | FMI confidentiality, well-disjoint split, proxy datasets, and synthetic data. |
 | `checkpoints/apgranet_p025_seed3407.pt` | Released APGRA-Net checkpoint used for the 25% label, seed-3407 paper result. |
 | `demo/` | Generated synthetic images, split manifests, mini configuration, and a CPU run script. |
 | `results.csv` | The manuscript's 25% and 100% FMI test comparison, including parameters, MACs, and segmentation metrics. |
@@ -74,7 +74,7 @@ See [LICENSE](LICENSE). The external proxy datasets and private FMI data retain 
 | `examples/example_01.png`, `example_02.png`, `example_03.png` | FMI input, expert mask, model prediction, and overlay. |
 | `examples/README.md` | Color legend for the visualizations. |
 | `CITATION.cff` | Software citation and release metadata. |
-| `CHANGELOG.md` | Public release history. |
+
 
 Configuration files inherit shared parameters through `base`. In filenames, `p010`, `p025`, `p050`, and `p100` indicate the fraction of labeled **training** images; `seed3407` and similar suffixes identify random seeds. These settings do not change the test split. The four result CSVs contain the values displayed in the manuscript; they are not recalculated from the three released examples.
 
