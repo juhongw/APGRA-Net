@@ -11,7 +11,7 @@ python -m pip install -r requirements.txt
 bash demo/run.sh
 ```
 
-The script generates ten synthetic images and masks, trains a small APGRA-Net for one epoch, selects a threshold on two validation images, and scores two test images. It writes `results/synthetic_demo/metrics.json` and prediction masks. No FMI data or GPU is needed. These demo scores are **not** the paper's FMI results. See [the synthetic example](demo/README.md) and [the user guide](docs/USER_GUIDE.md).
+The script generates ten synthetic images and masks, trains a small APGRA-Net for one epoch, selects a threshold on two validation images, and scores two test images. It writes `results/synthetic_demo/metrics.json` and prediction masks. No FMI data or GPU is needed. These demo scores are **not** the paper's FMI results. See [the synthetic example](demo/README.md) and [the user guide](documentation/USER_GUIDE.md).
 
 ## Dependencies and compute
 
@@ -183,5 +183,5 @@ repository nevertheless exposes every experiment configuration, training and
 evaluation entry point, metric implementation, the primary 25%-label
 checkpoint, the manuscript tables, deidentified qualitative cases, and a
 deterministic synthetic end-to-end test. See
-[`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) for the experiment map and
-[`docs/DATA.md`](docs/DATA.md) for the data-access boundary.
+[`documentation/REPRODUCIBILITY.md`](documentation/REPRODUCIBILITY.md) for the experiment map and
+[`documentation/DATA.md`](documentation/DATA.md) for the data-access boundary.
